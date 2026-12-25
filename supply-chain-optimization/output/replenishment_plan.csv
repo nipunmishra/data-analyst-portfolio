@@ -1,0 +1,5 @@
+sku,on_hand,lead_time_weeks,forecast_lead_time_units,safety_stock,reorder_point,recommended_order,estimated_order_cost,status
+SKU-A,210,2,274.0,15,290,80,9600.0,Reorder
+SKU-B,65,3,265.83,15,281,216,17280.0,Reorder
+SKU-C,160,1,53.41,6,60,0,0.0,Sufficient
+SKU-D,280,2,381.89,26,408,128,11520.0,Reorder

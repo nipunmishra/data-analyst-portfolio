@@ -1,0 +1,8 @@
+order_id,order_date,region,product,units,revenue
+S001,2026-01-05,North,Product A,3,3000
+S002,2026-01-12,North,Product B,2,1800
+S003,2026-01-18,South,Product A,4,4000
+S004,2026-01-21,West,Product B,1,900
+S005,2026-02-03,North,Product A,5,5000
+S006,2026-02-08,South,Product B,3,2700
+S007,2026-02-12,South,Product A,2,2000

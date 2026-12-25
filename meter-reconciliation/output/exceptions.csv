@@ -1,0 +1,6 @@
+month,site_id,meter_id,issue,record_count
+2026-01,DEMO-A,002,Missing evidence,0
+2026-01,DEMO-B,001,Duplicate evidence,2
+2026-01,DEMO-C,001,Unverified or incomplete evidence,1
+2026-01,DEMO-Z,001,Unexpected evidence key,1
+2026-01,DEMO-Z,001,Unexpected approval key,1

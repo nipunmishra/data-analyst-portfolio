@@ -1,0 +1,7 @@
+{
+  "test_weeks_per_sku": 13,
+  "sku_count": 4,
+  "model_mae": 5.441346153846153,
+  "naive_mae": 14.961538461538462,
+  "wape_pct": 5.234967622571691
+}

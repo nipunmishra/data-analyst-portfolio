@@ -1,0 +1,7 @@
+month,site_id,meter_id,evidence_id,verification_status
+2026-01,DEMO-A,001,PHOTO-001,Verified
+2026-01,DEMO-B,001,PHOTO-002,Verified
+2026-01,DEMO-B,001,PHOTO-003,Verified
+2026-01,DEMO-C,001,PHOTO-004,Pending
+2026-01,DEMO-D,001,PHOTO-005,Verified
+2026-01,DEMO-Z,001,PHOTO-006,Verified

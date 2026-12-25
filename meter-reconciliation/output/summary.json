@@ -1,0 +1,16 @@
+{
+  "expected_meters": 5,
+  "photo_status": {
+    "Verified": 2,
+    "Missing": 1,
+    "Review": 2
+  },
+  "approval_status": {
+    "Approved": 1,
+    "Pending": 4,
+    "Rejected": 0,
+    "Review": 0
+  },
+  "photo_verification_rate_pct": 40.0,
+  "exception_rows": 5
+}
