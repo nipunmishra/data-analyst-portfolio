@@ -1,0 +1,5 @@
+month,site_id,meter_id,approval_status
+2026-01,DEMO-A,001,Pending
+2026-01,DEMO-A,002,Pending
+2026-01,DEMO-D,001,Approved
+2026-01,DEMO-Z,001,Approved

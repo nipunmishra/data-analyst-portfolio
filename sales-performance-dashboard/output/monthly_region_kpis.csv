@@ -1,0 +1,7 @@
+month,region,revenue,units,orders,target,achievement_pct,target_status
+2026-01,North,4800,5,2,5000,96.0,Below target
+2026-01,South,4000,4,1,3500,114.29,Met
+2026-01,West,900,1,1,1500,60.0,Below target
+2026-02,North,5000,5,1,4500,111.11,Met
+2026-02,South,4700,5,2,5000,94.0,Below target
+2026-02,West,0,0,0,1000,0.0,Below target

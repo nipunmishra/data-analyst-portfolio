@@ -1,0 +1,6 @@
+month,site_id,meter_id,area,photo_status,approval_status
+2026-01,DEMO-A,001,North,Verified,Pending
+2026-01,DEMO-A,002,North,Missing,Pending
+2026-01,DEMO-B,001,South,Review,Pending
+2026-01,DEMO-C,001,North,Review,Pending
+2026-01,DEMO-D,001,West,Verified,Approved

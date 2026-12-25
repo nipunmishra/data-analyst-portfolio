@@ -1,0 +1,4 @@
+risk_band,customers,actual_churns,average_score
+Low,85,9,0.20600464469902235
+Medium,136,30,0.4409411624998609
+High,79,38,0.7197439460588739

@@ -1,0 +1,5 @@
+sku,on_hand,lead_time_weeks,unit_cost
+SKU-A,210,2,120
+SKU-B,65,3,80
+SKU-C,160,1,250
+SKU-D,280,2,90
